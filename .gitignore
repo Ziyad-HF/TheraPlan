@@ -1,0 +1,10 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# AutoCAD backup and temporary files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.ac$
